@@ -1,2 +1,2 @@
 # anima-mundi-lodge
-Site para nossa lodge ancestral, terreiro e egrégora 
+Anima Mundi Lodge — An international initiatic community dedicated to philosophical research, Egyptian Freemasonry, Hermetic wisdom, Vodou and ancestral heritage.
