@@ -1,0 +1,519 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#490c16">
+<title>Anima Mundi Lodge</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --red: #490c16;
+    --crimson: #851c2b;
+    --gold: #c5a059;
+    --light-gold: #e8d3a0;
+    --black: #14090b;
+    --ivory: #f2e8d5;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    background: var(--black);
+    color: var(--ivory);
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 21px;
+    line-height: 1.6;
+}
+
+h1, h2, h3, nav, .button, .brand {
+    font-family: 'Cinzel', Georgia, serif;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #21090e;
+    border-bottom: 1px solid var(--gold);
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    color: var(--gold);
+    font-size: 19px;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--light-gold);
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.hero {
+    min-height: 85vh;
+    padding: 70px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: radial-gradient(
+        ellipse at center,
+        #851c2b 0%,
+        #490c16 48%,
+        #21090e 100%
+    );
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 20px;
+    border: 1px solid #c5a05966;
+    pointer-events: none;
+}
+
+.emblem {
+    width: 230px;
+    max-width: 65%;
+    margin-bottom: 30px;
+    color: var(--gold);
+}
+
+.eyebrow {
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--gold);
+    margin-bottom: 18px;
+}
+
+h1 {
+    color: var(--light-gold);
+    font-size: clamp(35px, 6vw, 76px);
+    font-weight: 500;
+    letter-spacing: 4px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 25px;
+    font-style: italic;
+    max-width: 700px;
+}
+
+.ornament {
+    color: var(--gold);
+    letter-spacing: 12px;
+    margin: 25px 0;
+}
+
+.button {
+    display: inline-block;
+    border: 1px solid var(--gold);
+    color: var(--light-gold);
+    text-decoration: none;
+    padding: 13px 28px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: var(--gold);
+    color: var(--black);
+}
+
+section {
+    padding: 90px 8%;
+}
+
+.section-title {
+    color: var(--gold);
+    text-align: center;
+    font-size: clamp(25px, 4vw, 40px);
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.intro {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.intro p {
+    margin-bottom: 20px;
+}
+
+.traditions {
+    background: var(--red);
+    border-top: 1px solid #c5a05966;
+    border-bottom: 1px solid #c5a05966;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 45px auto 0;
+}
+
+.card {
+    border: 1px solid #c5a05966;
+    padding: 40px 30px;
+    background: #21090e80;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: var(--gold);
+    transform: translateY(-4px);
+    background: #21090e;
+}
+
+.symbol {
+    color: var(--gold);
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 20px;
+    color: var(--light-gold);
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 20px;
+}
+
+.research {
+    background: #1d0c10;
+    text-align: center;
+}
+
+.notice {
+    max-width: 750px;
+    margin: 30px auto;
+    border-top: 1px solid #c5a05966;
+    border-bottom: 1px solid #c5a05966;
+    padding: 30px;
+}
+
+footer {
+    text-align: center;
+    padding: 45px 20px;
+    border-top: 1px solid var(--gold);
+    background: #100709;
+    color: var(--gold);
+}
+
+footer p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+footer .brand {
+    font-size: 23px;
+}
+
+@media (max-width: 760px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 60px 6%;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .hero::before {
+        inset: 10px;
+    }
+
+    .subtitle {
+        font-size: 21px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a class="brand" href="#home">ANIMA MVNDI</a>
+
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#lodge">The Lodge</a>
+        <a href="#traditions">Traditions</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+
+    <!-- Temporary decorative emblem -->
+
+    <svg class="emblem" viewBox="0 0 240 240"
+         fill="none" stroke="currentColor"
+         stroke-width="1" aria-hidden="true">
+
+        <circle cx="120" cy="120" r="113"/>
+        <circle cx="120" cy="120" r="105"/>
+        <circle cx="120" cy="120" r="87"/>
+        <circle cx="120" cy="120" r="62"/>
+
+        <path d="M120 15 L211 173 L29 173 Z"/>
+        <path d="M120 225 L29 67 L211 67 Z"/>
+
+        <ellipse cx="120" cy="120" rx="35" ry="87"/>
+        <ellipse cx="120" cy="120" rx="87" ry="35"/>
+
+        <path d="M85 120 Q120 82 155 120
+                 Q120 158 85 120 Z"/>
+
+        <circle cx="120" cy="120" r="15"/>
+        <circle cx="120" cy="120" r="6"
+                fill="currentColor"/>
+
+        <path d="M120 0 V15 M120 225 V240
+                 M0 120 H15 M225 120 H240"/>
+    </svg>
+
+    <p class="eyebrow">
+        Ancient and Primitive Rite of Memphis-Misraïm
+    </p>
+
+    <h1>Anima Mundi Lodge</h1>
+
+    <p class="subtitle">
+        International Lodge of Philosophical
+        Studies and Research
+    </p>
+
+    <div class="ornament">✦ ─ ✦ ─ ✦</div>
+
+    <p>
+        Freemasonry · Hermeticism · Vodou · Ancestral Traditions
+    </p>
+
+    <a class="button" href="#lodge">
+        Discover Our Lodge
+    </a>
+
+</section>
+
+<section id="lodge">
+
+    <div class="intro">
+
+        <p class="eyebrow">Who we are</p>
+
+        <h2 class="section-title">The Soul of the World</h2>
+
+        <p>
+            Anima Mundi Lodge is an international lodge of
+            philosophical studies and research within the
+            Ancient and Primitive Rite of Memphis-Misraïm.
+        </p>
+
+        <p>
+            Our work brings together the study of initiatic
+            traditions, Hermetic philosophy, Vodou and
+            ancestral wisdom.
+        </p>
+
+        <p>
+            Through study, reflection and spiritual inquiry,
+            we seek to explore the relationship between
+            humanity, nature and the mysteries of existence.
+        </p>
+
+        <div class="ornament">── ✦ ──</div>
+
+    </div>
+
+</section>
+
+<section class="traditions" id="traditions">
+
+    <p class="eyebrow" style="text-align:center">
+        Paths of knowledge
+    </p>
+
+    <h2 class="section-title">Our Traditions</h2>
+
+    <div class="cards">
+
+        <article class="card">
+            <div class="symbol" aria-hidden="true">△</div>
+            <h3>Memphis-Misraïm</h3>
+            <p>
+                Egyptian Freemasonry, initiatic philosophy,
+                symbolism and the study of the mysteries.
+            </p>
+        </article>
+
+        <article class="card">
+            <div class="symbol" aria-hidden="true">☿</div>
+            <h3>Hermeticism</h3>
+            <p>
+                Hermetic philosophy, alchemy, cosmology
+                and the relationship between the
+                macrocosm and microcosm.
+            </p>
+        </article>
+
+        <article class="card">
+            <div class="symbol" aria-hidden="true">✦</div>
+            <h3>Vodou</h3>
+            <p>
+                The study of Vodou traditions, spiritual
+                practices and their philosophical
+                and cosmological foundations.
+            </p>
+        </article>
+
+        <article class="card">
+            <div class="symbol" aria-hidden="true">∞</div>
+            <h3>Ancestral Traditions</h3>
+            <p>
+                Ancestral memory, spiritual heritage,
+                transmission and the continuity of
+                traditional knowledge.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+<section class="research" id="research">
+
+    <p class="eyebrow">Knowledge and tradition</p>
+
+    <h2 class="section-title">Studies & Research</h2>
+
+    <div class="notice">
+        <p>
+            A space dedicated to philosophical essays,
+            symbolic investigations, historical research
+            and initiatic studies.
+        </p>
+
+        <p style="color:var(--gold); margin-top:20px">
+            Publications coming soon.
+        </p>
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <div class="intro">
+
+        <p class="eyebrow">Correspondence</p>
+
+        <h2 class="section-title">Contact the Lodge</h2>
+
+        <p>
+            Information regarding institutional correspondence
+            and membership inquiries will be available soon.
+        </p>
+
+        <div class="ornament">── ✦ ──</div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <a class="brand" href="#home">ANIMA MVNDI</a>
+
+    <p>
+        Ancient and Primitive Rite of Memphis-Misraïm
+    </p>
+
+    <p>
+        International Lodge of Philosophical Studies and Research
+    </p>
+
+    <p>
+        © 2026 Anima Mundi Lodge
+    </p>
+
+</footer>
+
+</body>
+</html>
