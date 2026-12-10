@@ -340,4 +340,27 @@ footer .brand {
     }
 }
 
+/* TEXT COLORS */
+
+body {
+    background-color: #14090b;
+    color: #f2e8d5;
+}
+
+p, li {
+    color: #f2e8d5;
+}
+
+h1, h2, h3, h4 {
+    color: #e8d3a0;
+}
+
+nav a, .brand, .button {
+    color: #e8d3a0;
+}
+
+.eyebrow, .symbol, .ornament {
+    color: #c5a059;
+}
+
 </style>
